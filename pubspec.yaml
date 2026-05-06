@@ -1,0 +1,73 @@
+name: stream_vision_ai
+description: "AI-powered live streaming platform like Kick with ML features"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  firebase_database: ^12.3.0
+  # UI & Animations
+  cupertino_icons: ^1.0.9
+  flutter_animate: ^4.5.2
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+
+  # Camera & Media
+  camera: ^0.12.0+1
+  image_picker: ^1.2.1
+  video_player: ^2.11.1
+  gal: ^2.3.2
+  flutter_webrtc: ^1.4.1
+  wakelock_plus: ^1.6.0
+  # Permissions
+  permission_handler: ^12.0.1
+
+  # State Management
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.5
+  flutter_riverpod: ^3.3.1
+
+  # Navigation
+  go_router: ^17.2.1
+
+  # Networking (for streaming integration)
+
+  crypto: ^3.0.7             # Signature HMAC-SHA1 pour Cloudinary
+  http: ^1.6.0
+  web_socket_channel: ^3.0.3
+
+  # Image Processing
+  image: ^4.8.0
+  image_gallery_saver_plus: ^4.0.1
+
+  # Utilities
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  intl: ^0.20.2
+  uuid: ^4.5.3
+  timeago: ^3.7.1
+  # Platform-specific ML
+  google_mlkit_face_detection: ^0.13.2
+  google_mlkit_text_recognition: ^0.15.1
+  google_mlkit_object_detection: ^0.15.1
+  google_mlkit_pose_detection: ^0.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.12
+
+flutter:
+  uses-material-design: true
+  generate: true
+

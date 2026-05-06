@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "728273820963",
+    "project_id": "stream-61960",
+    "storage_bucket": "stream-61960.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728273820963:android:4685cad425ee9410c9c096",
+        "android_client_info": {
+          "package_name": "com.example.stream_vision_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb6KczJyZ6Y0hyd2oIGmw8tU960fuftBo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
